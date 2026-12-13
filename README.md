@@ -26,10 +26,10 @@ Market research, language models and trading algorithms.<br><br>
 
 ### Open source
 
-| Project | What it does | |
+| Project | What it does | Language |
 | --- | --- | --- |
-| [Intraday Momentum Strategy](https://github.com/Ascensao/Intraday-momentum-strategy) | Replicates the paper "Beat the Market" on SPY, compares Polygon and Alpaca data and backtests the results | Python&nbsp;·&nbsp;★&nbsp;8 |
-| [ChatGPT Voice Assistant](https://github.com/Ascensao/python_chatGPT_voice) | Voice assistant built on the ChatGPT API | Python&nbsp;·&nbsp;★&nbsp;12 |
+| [Intraday Momentum Strategy](https://github.com/Ascensao/Intraday-momentum-strategy) | Replicates the paper "Beat the Market" on SPY, compares Polygon and Alpaca data and backtests the results | Python |
+| [ChatGPT Voice Assistant](https://github.com/Ascensao/python_chatGPT_voice) | Voice assistant built on the ChatGPT API | Python |
 | [Crypto Performance Tracker](https://github.com/Ascensao/crypto-performance-tracker) | Downloads crypto market data and charts comparative performance | Python |
 | [InstaReel Bulk Download](https://github.com/Ascensao/InstaReelBulkDownload) | Bulk download of Instagram Reels | Python |
 | [Plate Vision](https://github.com/Ascensao/plate-vision) | Licence plate detection with a deep-learning model | Python |
@@ -41,10 +41,5 @@ Market research, language models and trading algorithms.<br><br>
 
 ### Contact
 
-[qfiterminal.com](https://qfiterminal.com) · [qfi-labs.com](https://qfi-labs.com) · [Instagram](https://www.instagram.com/qfiterminal/) · [X](https://x.com/qfi_terminal) · [YouTube](https://www.youtube.com/@aiavenue1)<br>
+[qfiterminal.com](https://qfiterminal.com) · [qfi-labs.com](https://qfi-labs.com) · [Instagram](https://www.instagram.com/qfiterminal/) · [X](https://x.com/qfi_terminal)<br>
 Projects and partnerships: info@qfi-labs.com
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ascensao/ascensao/output/github-contribution-grid-snake-dark.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Ascensao/ascensao/output/github-contribution-grid-snake.svg">
-</picture>
