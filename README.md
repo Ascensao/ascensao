@@ -1,19 +1,14 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Bernardo Ascensão, founder of QFI Labs">
+  <img src="assets/header.svg" width="100%" alt="Bernardo Ascensão: software, data and infrastructure">
 </p>
 
 <p align="center">
-  <a href="https://qfi-labs.com"><img src="https://img.shields.io/badge/qfi--labs.com-0F2A26?style=for-the-badge&logoColor=7EC3B4&logo=googlechrome" alt="qfi-labs.com"></a>
-  <a href="https://qfiterminal.com"><img src="https://img.shields.io/badge/QFI%20Terminal-0F2A26?style=for-the-badge&logoColor=7EC3B4&logo=googlechrome" alt="qfiterminal.com"></a>
   <a href="https://www.linkedin.com/in/ascensao/"><img src="https://img.shields.io/badge/LinkedIn-0F2A26?style=for-the-badge&logoColor=7EC3B4&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzdFQzNCNCIgZD0iTTQuOTggMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0zIDkuNzVoNFYyMUgzek05LjUgOS43NWgzLjh2MS42aC4wNWMuNTMtMSAxLjgzLTIuMDUgMy43Ny0yLjA1IDQuMDMgMCA0Ljc4IDIuNjUgNC43OCA2LjFWMjFoLTR2LTQuOWMwLTEuMTctLjAyLTIuNjgtMS42My0yLjY4LTEuNjQgMC0xLjg5IDEuMjgtMS44OSAyLjZWMjFoLTR6Ii8%2BPC9zdmc%2B" alt="LinkedIn"></a>
-  <a href="https://x.com/qfi_terminal"><img src="https://img.shields.io/badge/X-0F2A26?style=for-the-badge&logoColor=7EC3B4&logo=x" alt="X"></a>
-  <a href="https://www.instagram.com/qfiterminal/"><img src="https://img.shields.io/badge/Instagram-0F2A26?style=for-the-badge&logoColor=7EC3B4&logo=instagram" alt="Instagram"></a>
-  <a href="mailto:info@qfi-labs.com"><img src="https://img.shields.io/badge/info%40qfi--labs.com-0F2A26?style=for-the-badge&logoColor=7EC3B4&logo=gmail" alt="info@qfi-labs.com"></a>
 </p>
 
-Founder of **[QFI Labs](https://qfi-labs.com)**. I design and build complete products: the data pipelines and models, the apps people use on Windows, iPhone and the web, and the servers they run on, which I set up and secure myself. Based in Portugal.
+I build software across the whole stack: data pipelines and models, native apps for Windows, iPhone and the web, and the servers they run on, which I set up and secure myself. Based in Portugal.
 
-### What I work on
+### What I do
 
 <table>
 <tr>
@@ -23,7 +18,7 @@ Desktop apps in Rust and Tauri, iPhone apps in Swift and React Native, web apps 
 </td>
 <td width="50%" valign="top">
 <b>Markets and data</b><br>
-A financial terminal, order-flow charts and research pipelines for equities, options, futures and crypto.
+Market data pipelines, order-flow and footprint charts, options analytics, backtesting and quantitative research across equities, futures and crypto.
 </td>
 </tr>
 <tr>
@@ -37,41 +32,6 @@ Models for market research, local language models, and object detection and trac
 </td>
 </tr>
 </table>
-
-### Products
-
-<table>
-<tr>
-<td width="25%" valign="top">
-<b><a href="https://qfiterminal.com">QFI Terminal</a></b><br>
-Equity research, options, crypto and macro in one terminal, with the funds you follow.<br><br>
-<code>live</code>
-</td>
-<td width="25%" valign="top">
-<b><a href="https://deepalphacharts.com">DeepAlpha</a></b><br>
-Order-flow charts for index futures on Windows: footprint, volume profiles, delta and replay.<br><br>
-<code>early access</code>
-</td>
-<td width="25%" valign="top">
-<b><a href="https://deepalphacharts.com/deeplevel">DeepLevel</a></b><br>
-Market-by-order liquidity heatmap with icebergs, stop runs and replay.<br><br>
-<code>new</code>
-</td>
-<td width="25%" valign="top">
-<b><a href="https://cursusmail.app">Cursus</a></b><br>
-Free email for Windows and iPhone. Every account in one place, with no ads and no usage analytics.<br><br>
-<code>App Store</code>
-</td>
-</tr>
-</table>
-
-### Security
-
-- **Post-quantum key exchange:** SSH and TLS with hybrid ML-KEM (`mlkem768x25519-sha256`, `X25519MLKEM768`).
-- **Encrypted backups:** encrypted on the client, replicated between two countries and verified on a schedule, with Proxmox Backup Server and ZFS.
-- **Network:** apps published through Cloudflare Tunnels, and admin access over a private WireGuard network (Tailscale).
-- **Applications:** two-factor sign-in, HMAC-signed requests between the edge and the servers, strength-checked passwords and access logs.
-- **Monitoring:** a daily health report on disks, ZFS pools and backups, and urgent alerts by email.
 
 ### Stack
 
@@ -96,6 +56,14 @@ Free email for Windows and iPhone. Every account in one place, with no ads and n
 
 **Tools**<br>
 <img src="https://skillicons.dev/icons?i=vscode,visualstudio&perline=14" alt="Visual Studio Code, Visual Studio">
+
+### Security
+
+- **Post-quantum key exchange:** SSH and TLS with hybrid ML-KEM (`mlkem768x25519-sha256`, `X25519MLKEM768`).
+- **Encrypted backups:** encrypted on the client, replicated between two countries and verified on a schedule, with Proxmox Backup Server and ZFS.
+- **Network:** apps published through Cloudflare Tunnels, and admin access over a private WireGuard network (Tailscale).
+- **Applications:** two-factor sign-in, HMAC-signed requests between the edge and the servers, strength-checked passwords and access logs.
+- **Monitoring:** a daily health report on disks, ZFS pools and backups, and urgent alerts by email.
 
 ### Open source
 
