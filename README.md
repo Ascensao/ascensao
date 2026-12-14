@@ -2,7 +2,7 @@
   <img src="assets/header.svg" width="100%" alt="Bernardo Ascensão: software, data and infrastructure">
 </p>
 
-I build software across the whole stack: data pipelines and models, native apps for Windows, iPhone and the web, and the servers they run on, which I set up and secure myself. Based in Portugal.
+I build systems end to end: quantitative research and machine learning, computer vision, native and web apps, and the secure infrastructure they run on. Based in Portugal.
 
 ### What I do
 
@@ -10,21 +10,31 @@ I build software across the whole stack: data pipelines and models, native apps 
 <tr>
 <td width="50%" valign="top">
 <b>Software engineering</b><br>
-Desktop apps in Rust and Tauri, iPhone apps in Swift and React Native, web apps in TypeScript and React, back ends in Python.
+Native apps for desktop and mobile, real-time web platforms, and the APIs and data services behind them.
 </td>
 <td width="50%" valign="top">
-<b>Markets and data</b><br>
-Market data pipelines, order-flow and footprint charts, options analytics, backtesting and quantitative research across equities, futures and crypto.
+<b>Quantitative finance</b><br>
+Tick-level market data, order-flow and market microstructure, options analytics, and systematic strategy research and backtesting.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<b>Infrastructure and security</b><br>
-Proxmox VE and ZFS, encrypted off-site backups, private networking and post-quantum key exchange.
+<b>AI and machine learning</b><br>
+Deep-learning models on market data, multi-agent systems built on language models, semantic search over private data, and models that run locally on GPU.
 </td>
 <td width="50%" valign="top">
-<b>AI and computer vision</b><br>
-Models for market research, local language models, and object detection and tracking in video.
+<b>Computer vision</b><br>
+Object detection and multi-object tracking in video, and turning match footage into tracking and event data.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b>Infrastructure</b><br>
+Virtualised servers across regions, private admin access, and automated, encrypted backups with monitoring.
+</td>
+<td width="50%" valign="top">
+<b>Security and cryptography</b><br>
+Post-quantum key exchange, file and backup encryption, two-factor authentication and signed communication between services.
 </td>
 </tr>
 </table>
@@ -42,24 +52,20 @@ Models for market research, local language models, and object detection and trac
 <img src="https://skillicons.dev/icons?i=postgres,sqlite,supabase&perline=14" alt="PostgreSQL, SQLite, Supabase"><br>
 <img src="https://img.shields.io/badge/pandas-0F2A26?style=for-the-badge&logoColor=7EC3B4&logo=pandas" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-0F2A26?style=for-the-badge&logoColor=7EC3B4&logo=numpy" alt="NumPy"> <img src="https://img.shields.io/badge/SciPy-0F2A26?style=for-the-badge&logoColor=7EC3B4&logo=scipy" alt="SciPy">
 
-**AI and computer vision**<br>
+**AI and machine learning**<br>
 <img src="https://skillicons.dev/icons?i=pytorch,opencv&perline=14" alt="PyTorch, OpenCV"><br>
-<img src="https://img.shields.io/badge/YOLO-0F2A26?style=for-the-badge&logoColor=7EC3B4&logo=ultralytics" alt="YOLO"> <img src="https://img.shields.io/badge/Ollama-0F2A26?style=for-the-badge&logoColor=7EC3B4&logo=ollama" alt="Ollama">
+<img src="https://img.shields.io/badge/YOLO-0F2A26?style=for-the-badge&logoColor=7EC3B4&logo=ultralytics" alt="YOLO"> <img src="https://img.shields.io/badge/Ollama-0F2A26?style=for-the-badge&logoColor=7EC3B4&logo=ollama" alt="Ollama"> <img src="https://img.shields.io/badge/LLM%20agents-0F2A26?style=for-the-badge&logoColor=7EC3B4" alt="LLM agents"> <img src="https://img.shields.io/badge/Semantic%20search-0F2A26?style=for-the-badge&logoColor=7EC3B4" alt="Semantic search">
 
-**Infrastructure and security**<br>
-<img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,docker,nginx,cloudflare,workers,githubactions,git,github&perline=14" alt="Linux, Debian, Ubuntu, Docker, Nginx, Cloudflare, Cloudflare Workers, GitHub Actions, Git, GitHub"><br>
-<img src="https://img.shields.io/badge/Proxmox-0F2A26?style=for-the-badge&logoColor=7EC3B4&logo=proxmox" alt="Proxmox"> <img src="https://img.shields.io/badge/WireGuard-0F2A26?style=for-the-badge&logoColor=7EC3B4&logo=wireguard" alt="WireGuard"> <img src="https://img.shields.io/badge/Tailscale-0F2A26?style=for-the-badge&logoColor=7EC3B4&logo=tailscale" alt="Tailscale"> <img src="https://img.shields.io/badge/Caddy-0F2A26?style=for-the-badge&logoColor=7EC3B4&logo=caddy" alt="Caddy"> <img src="https://img.shields.io/badge/OpenSSL-0F2A26?style=for-the-badge&logoColor=7EC3B4&logo=openssl" alt="OpenSSL"> <img src="https://img.shields.io/badge/Let%27s%20Encrypt-0F2A26?style=for-the-badge&logoColor=7EC3B4&logo=letsencrypt" alt="Let's Encrypt">
-
-**Tools**<br>
-<img src="https://skillicons.dev/icons?i=vscode,visualstudio&perline=14" alt="Visual Studio Code, Visual Studio">
+**Infrastructure**<br>
+<img src="https://skillicons.dev/icons?i=linux,docker,nginx,cloudflare,githubactions,git&perline=14" alt="Linux, Docker, Nginx, Cloudflare, GitHub Actions, Git">
 
 ### Security
 
-- **Post-quantum key exchange:** SSH and TLS with hybrid ML-KEM (`mlkem768x25519-sha256`, `X25519MLKEM768`).
-- **Encrypted backups:** encrypted on the client, replicated between two countries and verified on a schedule, with Proxmox Backup Server and ZFS.
-- **Network:** apps published through Cloudflare Tunnels, and admin access over a private WireGuard network (Tailscale).
-- **Applications:** two-factor sign-in, HMAC-signed requests between the edge and the servers, strength-checked passwords and access logs.
-- **Monitoring:** a daily health report on disks, ZFS pools and backups, and urgent alerts by email.
+- **Post-quantum cryptography:** hybrid post-quantum key exchange on remote access and web traffic.
+- **Encrypted backups:** encrypted on the client, replicated across regions and verified automatically.
+- **Private access:** admin access over a private, identity-based network rather than the open internet.
+- **Applications:** two-factor sign-in, signed requests between services, and audit logs.
+- **Monitoring:** health checks on hosts, storage and backups, with alerts when something needs attention.
 
 ### Open source
 
