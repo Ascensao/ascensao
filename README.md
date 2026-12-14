@@ -2,10 +2,6 @@
   <img src="assets/header.svg" width="100%" alt="Bernardo Ascensão: software, data and infrastructure">
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ascensao/"><img src="https://img.shields.io/badge/LinkedIn-0F2A26?style=for-the-badge&logoColor=7EC3B4&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzdFQzNCNCIgZD0iTTQuOTggMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0zIDkuNzVoNFYyMUgzek05LjUgOS43NWgzLjh2MS42aC4wNWMuNTMtMSAxLjgzLTIuMDUgMy43Ny0yLjA1IDQuMDMgMCA0Ljc4IDIuNjUgNC43OCA2LjFWMjFoLTR2LTQuOWMwLTEuMTctLjAyLTIuNjgtMS42My0yLjY4LTEuNjQgMC0xLjg5IDEuMjgtMS44OSAyLjZWMjFoLTR6Ii8%2BPC9zdmc%2B" alt="LinkedIn"></a>
-</p>
-
 I build software across the whole stack: data pipelines and models, native apps for Windows, iPhone and the web, and the servers they run on, which I set up and secure myself. Based in Portugal.
 
 ### What I do
